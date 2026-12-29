@@ -107,8 +107,7 @@ reports slicing errors for these examples that come from the profile, not from t
 
   PID-3 also carries a hospital number (MRN, type `MR`, assigned by York and Scarborough
   Teaching Hospitals `RCB`, the local acute trust for the requesting practice) and the
-  laboratory's own patient number (type `PI`, assigned by `Y8J7D`); these are recorded in the
-  NW GMSA [MRN-Mapping](https://github.com/nw-gmsa/Testing/blob/main/MRN-Mapping.md):
+  laboratory's own patient number (type `PI`, assigned by `Y8J7D`):
 
   | NHS Number | MRN (`RCB`) | Laboratory patient number (`Y8J7D`, `PI`) |
   |---|---|---|

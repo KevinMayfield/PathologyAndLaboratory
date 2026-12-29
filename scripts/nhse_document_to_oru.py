@@ -67,8 +67,7 @@ EXAMPLES = [
 # developers can trace them. Each NHS Number in the NHS England examples is replaced by one
 # of them; the sex matches the examples' content (HPV cervical screening is female).
 # MRNs (York and Scarborough, RCB - the local acute trust for Pickering Medical Practice) and the
-# laboratory's own patient numbers (Y8J7D, type PI) are recorded in the NW GMSA Testing repository's
-# MRN-Mapping.md (https://github.com/nw-gmsa/Testing/blob/main/MRN-Mapping.md).
+# laboratory's own patient numbers (Y8J7D, type PI) are the ones listed on the page this script writes.
 TEST_PATIENTS = {
     "9727710638": {"nhs_number": "9999999468", "family": "EDITESTPATIENT", "given": "ONE", "middle": "John",
                    "birth_date": "19250127", "sex": "M", "postcode": "B6 5RQ",
@@ -455,8 +454,7 @@ reports slicing errors for these examples that come from the profile, not from t
 
   PID-3 also carries a hospital number (MRN, type `MR`, assigned by York and Scarborough
   Teaching Hospitals `RCB`, the local acute trust for the requesting practice) and the
-  laboratory's own patient number (type `PI`, assigned by `Y8J7D`); these are recorded in the
-  NW GMSA [MRN-Mapping](https://github.com/nw-gmsa/Testing/blob/main/MRN-Mapping.md):
+  laboratory's own patient number (type `PI`, assigned by `Y8J7D`):
 
   | NHS Number | MRN (`RCB`) | Laboratory patient number (`Y8J7D`, `PI`) |
   |---|---|---|
